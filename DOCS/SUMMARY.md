@@ -4,9 +4,11 @@
 ## Status  
 - [x] Initial Project Setup  
 - [x] Git Initialized  
-- [/] Documentation Foundation  
+- [x] Documentation Foundation  
+- [x] Pushed to GitHub (https://github.com/Otterdays/Ready-Resizer)  
 
 ## Quick Links  
+- [GitHub Repository](https://github.com/Otterdays/Ready-Resizer)  
 - [README.md](../README.md)  
 - [SBOM.md](SBOM.md)  
 - [SCRATCHPAD.md](SCRATCHPAD.md)  
